@@ -1,5 +1,7 @@
 # SSH Brute Force Detector
 
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/Tests-40%20passing-brightgreen) ![License](https://img.shields.io/badge/License-MIT-green)
+
 A command-line tool that parses SSH authentication logs, identifies brute-force
 attacker IPs, and generates firewall block commands — all with zero external
 dependencies.
@@ -243,14 +245,6 @@ is intentionally different:
 
 ---
 
-## Learning Objectives
-
-- [ ] Understand the `syslog` format used by `sshd`
-- [ ] Understand how count-based brute-force detection works
-- [ ] Understand the difference between `iptables` and `ufw` rule insertion
-- [ ] Understand why `fail2ban` combines a count threshold *and* a time window
-- [ ] Understand why disabling password authentication (SSH keys only) eliminates this entire attack surface
-
 ---
 
 ## References
@@ -269,4 +263,3 @@ MIT — see [LICENSE](LICENSE) for full terms and responsible use guidelines.
 
 ---
 
-*NullAI Lab — SSH Brute Force Detector*
